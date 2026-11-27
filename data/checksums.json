@@ -1,0 +1,395 @@
+{
+  "abu-airport-1.mat": {
+    "group": "ABU-Airport",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-airport-1.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2735837,
+    "sha256": "0705395c9922948083bdd60a2889300c30d17d901648849705b4f35157b8c780",
+    "mat_keys": {
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      },
+      "data": {
+        "shape": [
+          100,
+          100,
+          205
+        ],
+        "dtype": "uint16"
+      }
+    }
+  },
+  "abu-airport-2.mat": {
+    "group": "ABU-Airport",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-airport-2.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2802536,
+    "sha256": "7121476e700001e76191d6ee6bc6f2d5f680c0fe49186b61a57f10fcac7718b9",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          205
+        ],
+        "dtype": "uint16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-airport-3.mat": {
+    "group": "ABU-Airport",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-airport-3.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2774082,
+    "sha256": "97b574be2de8c1ae3158b60b4aa34676c59a218398fc096c0dcdf125a6c74495",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          205
+        ],
+        "dtype": "int16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-airport-4.mat": {
+    "group": "ABU-Airport",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-airport-4.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2570267,
+    "sha256": "c10cb987f0a75ad5834da2be35e2cfe740660fd9094521dd6d047de535a2a72b",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          191
+        ],
+        "dtype": "uint16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-beach-1.mat": {
+    "group": "ABU-Beach",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-beach-1.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 3770218,
+    "sha256": "b1fa88474fbc06f2e654e4452d8f7f98757c199197e2b7fec1977a5c5753fcb0",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          150,
+          150,
+          188
+        ],
+        "dtype": "int16"
+      },
+      "map": {
+        "shape": [
+          150,
+          150
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-beach-2.mat": {
+    "group": "ABU-Beach",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-beach-2.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 1562254,
+    "sha256": "3ec5f0c5c36b2f98a41f9d9e69946e9f3e6fdbeee0f42b3e402485a4efd9bb80",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          193
+        ],
+        "dtype": "int16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-beach-3.mat": {
+    "group": "ABU-Beach",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-beach-3.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2427882,
+    "sha256": "56622ebe89aa1a37aced4b41286eb0a045677553f637c63f90c8222f1027f576",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          188
+        ],
+        "dtype": "int16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-beach-4.mat": {
+    "group": "ABU-Beach",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-beach-4.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 8619619,
+    "sha256": "8afeb82db5cffcd942bc595568526ac6ad8635ee1b43050275cf8f8e339b797f",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          150,
+          150,
+          102
+        ],
+        "dtype": "float64"
+      },
+      "map": {
+        "shape": [
+          150,
+          150
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-urban-1.mat": {
+    "group": "ABU-Urban",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-urban-1.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2666116,
+    "sha256": "951d8d9c405d7ae200634dfd5244586545c01a561b1028f0e65e09e562523942",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          204
+        ],
+        "dtype": "int16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-urban-2.mat": {
+    "group": "ABU-Urban",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-urban-2.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2678487,
+    "sha256": "ed900cbde844582dd51943f920eac47c3a4e7f4cf3e0ae7612fdfb80b7ee7807",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          207
+        ],
+        "dtype": "int16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-urban-3.mat": {
+    "group": "ABU-Urban",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-urban-3.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2262918,
+    "sha256": "a4e4ef3c512b72510f5852300a5050e9e544f80abb021d79ee04921c2070598b",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          191
+        ],
+        "dtype": "uint16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-urban-4.mat": {
+    "group": "ABU-Urban",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-urban-4.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2837140,
+    "sha256": "6d6b81c9688f883a9ca59ff99ebc8053c5be1a14099960c460ba420d8507e676",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          205
+        ],
+        "dtype": "int16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "abu-urban-5.mat": {
+    "group": "ABU-Urban",
+    "url": "https://raw.githubusercontent.com/sxt1996/Airport-Beach-Urban-ABU/master/abu-urban-5.mat",
+    "original_url": "http://xudongkang.weebly.com/data-sets.html (HTTP 404)",
+    "bytes": 2809140,
+    "sha256": "16a50cfca9d6c4783adfd663e9d1e5e948ddaad950912b58577a604c86eb64c5",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          100,
+          100,
+          205
+        ],
+        "dtype": "int16"
+      },
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "San_Diego.mat": {
+    "group": "SanDiego",
+    "url": "https://raw.githubusercontent.com/yousefan/AED-algorithm/master/Data/San_Diego.mat",
+    "original_url": "AVIRIS JPL / AED-algorithm benchmark",
+    "bytes": 2945758,
+    "sha256": "9800a9fbd9d043c46171b14c5ef1077f57be287ccf3a61198cc1746b6217d2cb",
+    "mat_keys": {
+      "map": {
+        "shape": [
+          100,
+          100
+        ],
+        "dtype": "uint8"
+      },
+      "data": {
+        "shape": [
+          100,
+          100,
+          189
+        ],
+        "dtype": "uint16"
+      }
+    }
+  },
+  "HYDICE-urban.mat": {
+    "group": "HYDICE-Urban",
+    "url": "https://raw.githubusercontent.com/sxt1996/HYDICE/master/HYDICE-urban.mat",
+    "original_url": "ERDC / sxt1996 HYDICE benchmark",
+    "bytes": 2544597,
+    "sha256": "a998766a7180bcacaf5d2163d57857726d80b42f64b490083de85f072b593f4b",
+    "mat_keys": {
+      "data": {
+        "shape": [
+          80,
+          100,
+          175
+        ],
+        "dtype": "float64"
+      },
+      "map": {
+        "shape": [
+          80,
+          100
+        ],
+        "dtype": "uint8"
+      }
+    }
+  },
+  "Salians_syn.mat": {
+    "group": "Salinas-Anomaly",
+    "url": "https://raw.githubusercontent.com/zephyrhours/Hyperspectral-Anomaly-Detection-LSUNRSORAD-and-LSAD-CR-IDW-/master/Salians_syn.mat",
+    "original_url": "https://www.ehu.eus/ccwintco/uploads/a/a3/Salinas_corrected.mat (HTTP 403)",
+    "bytes": 4483201,
+    "sha256": "0de0b56945c182fc8f7caf81201ce9bedd3ddc604210c66ae36913dc811fbcc1",
+    "mat_keys": {
+      "hsi": {
+        "shape": [
+          120,
+          120,
+          204
+        ],
+        "dtype": "float64"
+      }
+    }
+  },
+  "Salians_syn_gt.mat": {
+    "group": "Salinas-Anomaly",
+    "url": "https://raw.githubusercontent.com/zephyrhours/Hyperspectral-Anomaly-Detection-LSUNRSORAD-and-LSAD-CR-IDW-/master/Salians_syn_gt.mat",
+    "original_url": "https://www.ehu.eus/ccwintco/ (HTTP 403)",
+    "bytes": 319,
+    "sha256": "5416b956df068a2fa21e3ddbdf5e2dc8d56a2331d22625fba444347bf9356a6f",
+    "mat_keys": {
+      "hsi_gt": {
+        "shape": [
+          120,
+          120
+        ],
+        "dtype": "uint8"
+      }
+    }
+  }
+}

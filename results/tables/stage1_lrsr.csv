@@ -1,0 +1,7 @@
+scene,iterations,runtime_sec,fraction_passed,final_primal_res,final_dual_res
+abu-airport-1,11,2.1955,0.16,0.000887,0.000671
+abu-beach-2,14,2.3691,0.16,0.000241,0.000754
+abu-urban-1,10,1.8015,0.16,0.00082,0.000558
+HYDICE-urban,8,0.7757,0.16,0.000881,0.000357
+San-Diego,7,0.963,0.16,0.000987,0.000711
+Salinas-syn,10,2.9734,0.16,0.000962,0.000857

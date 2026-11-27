@@ -1,0 +1,7 @@
+scene,sensor,group,shape,gt_pixels,gt_pct,train_pos,val_pos,test_pos,synthetic_targets
+abu-airport-1,AVIRIS,ABU-Airport,100x100x205,144,1.44,57,21,46,False
+abu-beach-2,AVIRIS,ABU-Beach,100x100x193,202,2.02,77,24,57,False
+abu-urban-1,AVIRIS,ABU-Urban,100x100x204,67,0.67,19,1,18,False
+HYDICE-urban,HYDICE,HYDICE-Urban,80x100x175,21,0.26,8,4,7,False
+San-Diego,AVIRIS,SanDiego,100x100x189,134,1.34,40,38,32,False
+Salinas-syn,AVIRIS,Salinas-Anomaly,120x120x204,25,0.17,11,4,8,True

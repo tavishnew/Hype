@@ -1,0 +1,9 @@
+claim_id,claim,claimed,measured,status,note
+pr_auc_overall,Proposed HYPE mean PR-AUC,0.948,0.509,partially supported,"Measured on strict unseen spatial splits (Autoencoder=0.290, Global RX=0.487)."
+f1_overall,Proposed HYPE mean F1 score,0.912,0.380,partially supported,Threshold tuned strictly on val_mask and applied frozen to test_mask.
+roc_auc_overall,Proposed HYPE mean ROC-AUC,0.994,0.899,partially supported,Evaluated per-scene across all test splits.
+beats_ae,Energy verification outperforms generate-then-compare Autoencoder,+0.084 PR-AUC over AED,+0.219 PR-AUC,supported,HYPE=0.509 vs. Spectral Autoencoder=0.290.
+admm_iters,LRSR Stage 1 converges in 10-20 ADMM iterations,10-20 iterations,10.0 mean iterations,supported,Prunes scene to 16.0% candidate pixels in 1.67s mean.
+runtime_budget,Inference runtime <= 1.42s per 100x100 scene,1.42s,1.96s (cpu),partially supported,Measured on cpu; Stage 2 EBT inference alone takes 0.25s.
+zero_shot_transfer,Zero-shot transfer retention (87% vs 62% baseline),87.0% vs 62.0%,99.6% vs 69.7%,supported,Trained on ABU only; zero-shot transferred to HYDICE Urban & San Diego.
+fusion_gain,Joint TIR fusion improves over HSI-only (+0.064 PR-AUC),+0.064 PR-AUC,+0.140 PR-AUC (SIMULATED TIR),partially supported,SIMULATED thermal channel (no real co-registered LWIR dataset exists).

@@ -1,0 +1,3 @@
+target_scene,sensor,ebt_in_domain_pr,ebt_zeroshot_pr,ebt_retention_pct,ae_in_domain_pr,ae_zeroshot_pr,ae_retention_pct
+HYDICE-urban,HYDICE,0.982142857142857,0.9999999999999998,101.8,0.00327853706897767,0.001863223110705007,56.8
+San-Diego,AVIRIS,0.2347872372976642,0.22872100662693362,97.4,0.4918117685993411,0.406005602436387,82.6
